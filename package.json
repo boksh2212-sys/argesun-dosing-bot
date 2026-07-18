@@ -1,0 +1,14 @@
+{
+  "name": "argesun-dosing-bot",
+  "version": "1.0.0",
+  "description": "WhatsApp bot for Argesun (injectable artesunate) dose calculation",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "axios": "^1.7.2"
+  }
+}
